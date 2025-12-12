@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic 8 Ball</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Magic 8 Ball</h1>
+        <p class="subtitle">Ask a question and shake the ball</p>
+        
+        <div class="magic-ball-container">
+            <div class="magic-ball" id="magicBall">
+                <div class="window">
+                    <div class="triangle">
+                        <div class="answer" id="answer"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <input type="text" id="questionInput" placeholder="Ask your question..." />
+            <button id="shakeButton" class="shake-btn">Shake the Ball</button>
+        </div>
+        
+        <div class="question-display" id="questionDisplay"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
